@@ -6,9 +6,8 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I have completed my bachelor's degree in Harbin Institute of Technology, and continued my master's degree in Nanyang Technological University (Singapore). I expect to begin my Ph.D. in City University of Hong Kong in 2026 spring. 
-
-I'm interested in Large Language Model and Multi-modal Learning. Currently, I am internships in ByteDance(Beijing), working on Recommendation System.
+I earned my bachelor's degree from Harbin Institute of Technology and a master's degree from Nanyang Technological University, Singapore. I am set to commence my Ph.D. at the City University of Hong Kong in Spring 2026. 
+My research interests lie in Large Language Models and Multi-modal Learning. Currently, I am an intern at ByteDance in Beijing, working on Recommendation Systems.
 
 <!-- This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
 
