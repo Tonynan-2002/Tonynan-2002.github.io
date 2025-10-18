@@ -24,7 +24,7 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "person.png"
-  name             : "Haotian Nan"
+  name             : "Nan Haotian"
   pronouns         : # example: "she/her"  
   bio              : "PhD in CityUHK, RecSys & MLLM"
   location         : "Beijing, China"

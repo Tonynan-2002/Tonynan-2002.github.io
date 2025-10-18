@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Self Introduction"
+title: "Nan Haotian"
 author_profile: true
 redirect_from: 
   - /about/
